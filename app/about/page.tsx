@@ -26,13 +26,12 @@ export default function AboutPage() {
           </div>
           <PageSection title="Our Story">
             <p>
-              AAM Partners LLC was founded with a simple mission: make online shopping easier for
-              families by bringing together quality products across every category in one trusted
-              marketplace. From electronics and home essentials to toys, beauty, and pet supplies —
-              we curate products that deliver real value.
+              USA Sell Co was built for shoppers who want useful products without the runaround —
+              home upgrades, everyday tech, family favorites, travel gear, and more in one
+              confident marketplace.
             </p>
             <p className="mt-4">
-              Based in Virginia Beach, Virginia, we work with reliable suppliers to offer competitive
+              Based in Whitesboro, Texas, we work with reliable suppliers to offer competitive
               prices without compromising on quality. Every product in our catalog is selected with
               care, and our team is dedicated to making your shopping experience smooth from browsing
               to checkout.
@@ -42,9 +41,9 @@ export default function AboutPage() {
 
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {[
-            { icon: ShoppingBag, title: "Wide Selection", desc: "12+ categories covering everything your home and family needs." },
+            { icon: ShoppingBag, title: "Wide Selection", desc: "Departments spanning home, tech, family, beauty, travel, and more." },
             { icon: Award, title: "Trusted Quality", desc: "Every product is carefully vetted for quality, value, and reliability." },
-            { icon: Heart, title: "Customer First", desc: "30-day returns, responsive support, and a satisfaction guarantee." },
+            { icon: Heart, title: "Customer First", desc: "30-day returns, responsive support, and a satisfaction-minded approach." },
             { icon: Check, title: "Easy Shopping", desc: "One marketplace, one checkout — no jumping between multiple stores." },
           ].map(({ icon: Icon, title, desc }) => (
             <div key={title} className="rounded-xl border border-border bg-card p-6 text-center shadow-sm">

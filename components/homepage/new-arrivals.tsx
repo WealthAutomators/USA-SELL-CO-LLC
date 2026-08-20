@@ -13,7 +13,11 @@ export function NewArrivals() {
   return (
     <section className="py-12 md:py-16">
       <Container>
-        <SectionHeading title="New Arrivals" viewMoreLink="/new-arrivals" />
+        <SectionHeading
+          title="JUST IN"
+          subtitle="Fresh products worth taking a look at."
+          viewMoreLink="/new-arrivals"
+        />
         <Carousel slidesToShow={4} className="px-8">
           {products.map((product) => (
             <ProductCard key={product.id} product={product} />

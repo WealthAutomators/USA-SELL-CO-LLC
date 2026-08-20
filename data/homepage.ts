@@ -8,122 +8,198 @@ export const heroSlides: HeroSlide[] = [
   {
     id: "1",
     image: "/hero/hero-1.jpg",
-    headline: "Everything Your Home Needs, All in One Place.",
+    headline: "EVERYDAY FINDS.\nBETTER CHOICES.",
     description:
-      "Shop electronics, home essentials, toys, beauty products, kitchen accessories and more at prices you'll love.",
-    ctaText: "Shop Collection",
+      "Discover useful products for your home, work, family and everyday life.",
+    ctaText: "Shop Now",
     ctaLink: "/shop",
-    secondaryCtaText: "Today's Deals",
+    secondaryCtaText: "Explore Deals",
     secondaryCtaLink: "/shop?sale=true",
   },
 ];
+
+export const heroProductSlugs = [
+  "ceramic-nonstick-skillet-set",
+  "portable-power-bank-65w",
+  "weekender-duffel-bag",
+  "compression-packing-cubes",
+] as const;
 
 export const features: Feature[] = [
   {
     id: "1",
     icon: "truck",
-    title: "Fast Shipping",
-    description: "Free shipping on orders over $75. Delivered in 3–5 business days.",
+    title: "Free Shipping Over $75",
+    description: "Nationwide delivery in 3–5 business days on qualifying orders.",
   },
   {
     id: "2",
     icon: "shield",
     title: "Secure Checkout",
-    description: "Your payment information is protected with industry-standard encryption.",
+    description: "Encrypted payments and a checkout flow built for confidence.",
   },
   {
     id: "3",
     icon: "rotate",
-    title: "Easy Returns",
-    description: "Hassle-free 30-day returns on most items. We make it simple.",
+    title: "Easy 30-Day Returns",
+    description: "Changed your mind? Send it back within 30 days, no drama.",
   },
   {
     id: "4",
     icon: "headphones",
-    title: "Customer Support",
-    description: "Our friendly team is available Mon–Fri to help with orders and questions.",
-  },
-  {
-    id: "5",
-    icon: "star",
-    title: "Trusted Quality",
-    description: "Every product is carefully selected for quality, value, and reliability.",
+    title: "Helpful Support",
+    description: "Our team is available Mon–Fri to help with orders and questions.",
   },
 ];
 
 export const dealsEndTime = new Date(Date.now() + 1000 * 60 * 60 * 18).toISOString();
 
-export const homepageDealsSlugs = [
-  "wireless-earbuds",
-  "electric-kettle",
+export const quickShopCategorySlugs = [
+  "electronics",
+  "home-kitchen",
+  "beauty",
+  "sports-outdoors",
+  "office-supplies",
+  "toys-games",
+  "baby-products",
+  "pet-supplies",
+  "fashion-accessories",
+  "health-wellness",
+  "travel",
+  "bathroom",
+] as const;
+
+export const homepagePicksSlugs = [
+  "ceramic-nonstick-skillet-set",
+  "portable-power-bank-65w",
+  "automatic-pet-fountain",
+  "magnetic-building-tiles",
+  "weekender-duffel-bag",
+  "smart-body-scale",
   "air-fryer",
-  "dog-bed",
   "bath-towel-set",
-  "sunglasses-classic",
+] as const;
+
+export const homepageDealsSlugs = [
+  "portable-power-bank-65w",
+  "air-fryer",
+  "bath-towel-set",
+  "dog-bed",
+  "compression-packing-cubes",
+  "heated-eyelash-curler",
 ] as const;
 
 export const homepageBestsellerSlugs = [
-  "wireless-earbuds",
-  "bluetooth-speaker",
-  "bath-towel-set",
+  "air-fryer",
+  "ceramic-nonstick-skillet-set",
   "yoga-mat",
-  "kids-learning-tablet",
-  "coffee-grinder",
   "dog-bed",
-  "electric-kettle",
+  "magnetic-building-tiles",
+  "coffee-grinder",
+  "weekender-duffel-bag",
+  "portable-power-bank-65w",
 ] as const;
 
 export const homepageFeaturedSlugs = [
-  "wireless-earbuds",
-  "electric-kettle",
+  "ceramic-nonstick-skillet-set",
+  "portable-power-bank-65w",
   "bath-towel-set",
-  "kids-learning-tablet",
-  "standing-desk-lamp",
+  "magnetic-building-tiles",
+  "cork-desk-pad-xl",
   "air-fryer",
   "yoga-mat",
   "dog-bed",
-  "coffee-grinder",
-  "bluetooth-speaker",
 ] as const;
 
 export const homepageNewArrivalSlugs = [
-  "stem-robot-kit",
-  "vitamin-c-serum-set",
-  "baby-monitor",
-  "foam-roller",
+  "wireless-hdmi-cast-kit",
+  "countertop-ice-maker",
+  "jade-roller-gua-sha-set",
+  "camping-hammock-double",
+  "white-noise-sleep-machine",
+  "tsa-toiletry-bottle-kit",
 ] as const;
+
+export const lifestyleCollections = [
+  {
+    id: "1",
+    title: "For The Home",
+    description: "Kitchen, bathroom, and living-space upgrades that earn their keep.",
+    image: "/banners/lifestyle-home.jpg",
+    href: "/categories/home-kitchen",
+    size: "large" as const,
+  },
+  {
+    id: "2",
+    title: "For The Office",
+    description: "Desk tools that make focus feel a little easier.",
+    image: "/banners/lifestyle-office.jpg",
+    href: "/categories/office-supplies",
+    size: "small" as const,
+  },
+  {
+    id: "3",
+    title: "For The Family",
+    description: "Toys, baby gear, and shared favorites for everyday life.",
+    image: "/banners/lifestyle-family.jpg",
+    href: "/categories/toys-games",
+    size: "small" as const,
+  },
+  {
+    id: "4",
+    title: "For The Weekend",
+    description: "Outdoor and wellness picks for time off the clock.",
+    image: "/banners/lifestyle-weekend.jpg",
+    href: "/categories/sports-outdoors",
+    size: "medium" as const,
+  },
+  {
+    id: "5",
+    title: "For The Traveler",
+    description: "Packing systems and trip essentials that stay organized.",
+    image: "/banners/lifestyle-travel.jpg",
+    href: "/categories/travel",
+    size: "medium" as const,
+  },
+  {
+    id: "6",
+    title: "For The Creator",
+    description: "Tech and lighting that support projects and play.",
+    image: "/banners/lifestyle-creator.jpg",
+    href: "/categories/electronics",
+    size: "small" as const,
+  },
+];
 
 export const promotionalBanner: PromoBanner = {
   id: "1",
-  title: "Upgrade Your Everyday Living",
-  description:
-    "Discover premium products for every room in your home, from smart electronics to comfortable essentials, all in one place.",
-  buttonText: "Shop Deals",
-  buttonLink: "/shop?sale=true",
+  title: "MAKE EVERYDAY\nA LITTLE BETTER.",
+  description: "Smart finds for the way you live, work and play.",
+  buttonText: "Shop the Collection",
+  buttonLink: "/shop",
   image: "/banners/featured.jpg",
 };
 
 export const aboutSection = {
-  title: "Shopping Made Easy.",
+  title: "SHOPPING WITHOUT THE RUNAROUND.",
   description:
-    "AAM Partners LLC brings together quality products across multiple categories, helping families find everything they need in one trusted online marketplace. We focus on affordability, reliability, and a smooth shopping experience from browsing to checkout.",
+    "USA Sell Co brings together useful products across home, technology, family, work and everyday living, making it easier to find something worth bringing home.",
   checklist: [
-    "Wide selection across 12+ categories",
-    "Competitive prices on everyday essentials",
-    "Fast, reliable shipping nationwide",
-    "Dedicated customer support team",
+    "Broad selection across home, tech, family, and lifestyle",
+    "Clear pricing with regular deal opportunities",
+    "Nationwide shipping with tracking on every order",
+    "Friendly support when you need a hand",
   ],
-  buttonText: "Learn More About Us",
-  buttonLink: "/about",
+  buttonText: "Explore USA Sell Co",
+  buttonLink: "/shop",
   image: "/banners/about.jpg",
 };
 
 export const featuredCollection = {
-  title: "Featured Products",
-  description:
-    "Hand-picked favorites across electronics, home, beauty, and more — everything you need in one marketplace.",
+  title: "Today's Picks",
+  description: "A rotating mix of useful finds across the store.",
   bannerImage: "/banners/featured.jpg",
-  categorySlug: "electronics",
+  categorySlug: "home-kitchen",
 };
 
 export const bestSellerTabs = [
@@ -135,8 +211,8 @@ export const bestSellerTabs = [
 ];
 
 export const newsletter = {
-  title: "Get Exclusive Deals Before Everyone Else",
-  description: "Subscribe for discounts, new arrivals, and weekly offers.",
+  title: "GET THE GOOD STUFF FIRST.",
+  description: "New arrivals, useful finds and exclusive deals delivered to your inbox.",
   placeholder: "Enter your email address",
   buttonText: "Subscribe",
 };
