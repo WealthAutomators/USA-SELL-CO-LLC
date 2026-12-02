@@ -55,7 +55,7 @@ export const testimonials: Testimonial[] = [
     rating: 5,
     text: "The Magnetic Building Tiles 100pc feels well made and looks even better in person. Idea booklet included, compatible with major brands — every detail works the way it should.",
     product: "Magnetic Building Tiles 100pc",
-    location: "Whitesboro, TX",
+    location: "Denver, CO",
   },
   {
     id: "8",
