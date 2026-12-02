@@ -40,7 +40,7 @@ export function CustomerReviews() {
         <SectionHeading
           title="WHAT SHOPPERS ARE SAYING"
           centered
-          subtitle="Real feedback from recent USA Sell Co orders."
+          subtitle="What customers say about the products they use every day."
         />
 
         <div className="mx-auto grid max-w-5xl gap-4 md:grid-cols-[1fr_1.35fr_1fr] md:items-center md:gap-5">

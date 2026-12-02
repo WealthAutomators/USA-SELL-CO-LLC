@@ -5,13 +5,6 @@ export const company = {
   description:
     "USA Sell Co brings together useful products across home, technology, family, work and everyday living, making it easier to find something worth bringing home.",
   email: "usasellcollc@gmail.com",
-  address: {
-    street: "3265 CR 155",
-    city: "Whitesboro",
-    state: "TX",
-    zip: "76273",
-    country: "United States",
-  },
   social: {
     instagram: "https://instagram.com/usasellco",
     facebook: "https://facebook.com/usasellco",
